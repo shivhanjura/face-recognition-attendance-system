@@ -1,0 +1,2 @@
+
+    ret, frame = cap.read()
